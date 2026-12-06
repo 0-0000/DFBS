@@ -1,0 +1,19 @@
+# 构建产物与数据（走 release 附件，不进仓库）
+*.exe
+*.dat
+*.log
+*.obj
+*.o
+
+# 本地历史目录（内容分别在 itemorder / unrefactored 分支）
+/bin/
+/itemorder/
+/unrefactored/
+
+# 仅本地保留，不发布
+/BACKGROUND.md
+
+# 可重新生成的测试运行目录
+/itemorder/ITEM_ORDER_TEST/runs/
+__pycache__/
+*.pyc
