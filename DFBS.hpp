@@ -159,8 +159,8 @@ bool solve1(){
 			place(12, true, 0, 1);
 			return true;
 		}else{
-			// +1*2
-			if(item[13]) place(13, false, 0, 1);
+			// +1*2（竖放，占 (0,1)(1,1)）
+			if(item[13]) place(13, true, 0, 1);
 			// +1*1
 			if(item[14]) place(14, false, 2, 1);
 		}
@@ -637,8 +637,8 @@ bool solve19(){ // see solve12
 			--item[7];
 		// 此包的 3*2 分格只能有什么装什么
 		// 抉择 2*2/1*3 的分支不会带来新解
-		}else if(item[10]){ // 2*2
-			place(7, false, 0, grid_col);
+		}else if(item[10]){ // 2*2（3x2 分区：占 rows0-1，剩 row2 给 dom/unit）
+			place(10, false, 0, grid_col);
 			--item[10];
 			if(item[13]){ // 1*2
 				place(13, false, 2, grid_col);
@@ -680,11 +680,11 @@ bool solve19(){ // see solve12
 			
 			switch(dom){
 			case 3:
-				place(13, false, 2, grid_col);
+				place(13, false, 0, grid_col);
 			case 2:
 				place(13, false, 1, grid_col);
 			case 1:
-				place(13, false, 0, grid_col);
+				place(13, false, 2, grid_col);
 			}
 			
 			int unit = 6-2*dom;
@@ -1050,13 +1050,13 @@ bool solve25(){ // see solve10, solve21
 		if(item[10]){ // 2*2
 			place(10, false, 0, 1);
 			--item[10];
-			if(item[13]){ // +1*2
-				place(13, true, 0, 4);
+			if(item[13]){ // +1*2（2x3 分格剩余 col3）
+				place(13, true, 0, 3);
 				--item[13];
 			}else if(item[14]){ // +1*1
-				place(14, false, 0, 4);
+				place(14, false, 0, 3);
 				if(--item[14]){ // +1*1
-					place(14, false, 1, 4);
+					place(14, false, 1, 3);
 				}
 			}
 		}else{ // 1*2 & 1*1
