@@ -44,7 +44,7 @@ fc /b gen.dat DFBS.dat        :: 必须无差异（41,935 条状态、1,425,850 
 
 ## 4. Release 与 DOI
 
-- 1.0.0 的 Zenodo DOI：10.5281/zenodo.25128634（版本 DOI）；
+- `v1.0.0` 的 Zenodo **版本 DOI**：`10.5281/zenodo.25128634`；**概念 DOI**：`10.5281/zenodo.25128633`（徽章用这个）；
 - Release 描述、README 徽章与 CITATION.cff 的 doi 字段应一致；
 - 后续新 Release 会得到新的版本 DOI，概念 DOI（Concept DOI）保持不变。
 
