@@ -1,0 +1,11 @@
+﻿cff-version: 1.2.0
+message: "If you use this code or data, please cite the repository and its release."
+title: "DFBS: 三角洲行动背包的完备装箱求解器"
+type: software
+version: 1.0.0
+date-released: 2026-12-12
+repository-code: "https://github.com/0-0000/DFBS"
+url: "https://github.com/0-0000/DFBS"
+license: MIT
+authors:
+  - name: "0-0000"

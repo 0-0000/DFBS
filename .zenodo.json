@@ -1,0 +1,14 @@
+﻿{
+  "title": "DFBS: 三角洲行动背包的完备装箱求解器",
+  "description": "对 26 种背包的二维装箱完备求解：离线记忆化表 DFBS.dat 加在线二分查询，单次约微秒级；含独立校验程序，对 26 包全部极大输入（239,429 条）验证判定与摆法。",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    { "name": "0-0000" }
+  ],
+  "keywords": ["2D bin packing", "exact algorithm", "memoization", "Delta Force"],
+  "related_identifiers": [
+    { "identifier": "https://github.com/0-0000/DFBS", "relation": "isSupplementTo", "scheme": "url" }
+  ]
+}
