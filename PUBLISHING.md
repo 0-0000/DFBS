@@ -42,7 +42,13 @@ fc /b gen.dat DFBS.dat        :: 必须无差异（41,935 条状态、1,425,850 
 
 `v0.9.0`（itemorder 分支）的附件为旧版 `memo.exe` / `DFBS.exe` / `DFBS.dat`；`v0.1.0`（unrefactored）为 `DFBS_init.exe` / `DFBS_main.exe` / `DFBS.dat`。
 
-## 4. 发布前检查清单
+## 4. Release 与 DOI
+
+- 1.0.0 的 Zenodo DOI：10.5281/zenodo.25128634（版本 DOI）；
+- Release 描述、README 徽章与 CITATION.cff 的 doi 字段应一致；
+- 后续新 Release 会得到新的版本 DOI，概念 DOI（Concept DOI）保持不变。
+
+## 5. 发布前检查清单
 
 - [ ] `LICENSE` 的版权行改成自己的 ID（当前是 `DFBS contributors`）；
 - [ ] `README.md` 的版本说明、构建命令与当前 `main` 一致；
@@ -51,7 +57,7 @@ fc /b gen.dat DFBS.dat        :: 必须无差异（41,935 条状态、1,425,850 
 - [ ] Release 附件齐全、SHA256 与上表一致；
 - [ ] 仓库不含 `BACKGROUND.md` 与任何 `*.dat` / `*.exe` / `*.log`。
 
-## 5. 本地仓库命令（已执行，供复现）
+## 6. 本地仓库命令（已执行，供复现）
 
 ```bat
 git init -b main

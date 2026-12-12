@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25128634.svg)](https://doi.org/10.5281/zenodo.25128634)
+
 # 《三角洲行动》背包装填求解器
 
 给《三角洲行动》(指烽火地带模式，下同)的**全部** 26 种背包做装箱求解：**给定背包类型和一系列符合《三角洲》行动物品规格的物品，判断背包能否装下所有物品，并在有解时给出一种摆法**。
@@ -113,3 +115,18 @@ jkkkk
 
 - **坐标**：`memo`/`query` 用矩形背包的 `[5][9]`（行×列）；`DFBS.hpp` 起用 DF 分格图的 `[9][5]`（图行×图列），由 `apply_solution()` 转换。
 - **type 编号**：`DFBS.hpp` 里写死了 type 常量（`place(type,...)`、`item[t]`）。调整 `defs.h` 顺序时需要同步改；`memo` 与 `DFBS.dat` 的内容等价性不受顺序影响。
+
+---
+
+## 引用
+
+`ibtex
+@software{dfbs2026,
+  author  = {{0-0000}},
+  title   = {DFBS: 三角洲行动背包的完备装箱求解器},
+  year    = {2026},
+  version = {v1.0.0},
+  doi     = {10.5281/zenodo.25128634},
+  url     = {https://github.com/0-0000/DFBS}
+}
+`

@@ -6,6 +6,7 @@ version: 1.0.0
 date-released: 2026-12-12
 repository-code: "https://github.com/0-0000/DFBS"
 url: "https://github.com/0-0000/DFBS"
+doi: 10.5281/zenodo.25128634
 license: MIT
 authors:
   - name: "0-0000"
