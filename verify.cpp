@@ -46,7 +46,7 @@ static const char BAG[27][9][6] = {
 
 static int R, C, g_bt;
 static int g_input[15];
-static long long g_nodes, n_sol, n_nosol, n_bad;
+static long long g_nodes, n_sol, n_nosol, n_bad, g_cap_hit, n_unconfirmed;
 
 // 合法解检查：只有 type!=0 的格子是锚点；被覆盖格只带 used，不比较旋转
 static bool checkMode(int bt,int tr,int flip){
@@ -90,7 +90,7 @@ static bool checkSol(int bt){
 }
 static bool dfsBrute(uint64_t mask, int rem){
     if(rem==0) return true;
-    if(++g_nodes > 50000000LL) return false;
+    if(++g_nodes > 50000000LL){ ++g_cap_hit; return false; }
     uint64_t full = (R*C==64)? ~0ULL : ((1ULL<<(R*C))-1);
     int idx = __builtin_ctzll((~mask)&full);
     int r = idx/C, c = idx%C;
@@ -132,8 +132,10 @@ static void enumerate(int t, int areaUsed){
         } else {
             memset(item, 0, sizeof(item)); memcpy(item, g_input, sizeof(item));
             g_nodes = 0;
-            if(dfsBrute(0, R*C)){ printf("MISS bag %d\n", g_bt); n_bad++; exit(3); }
-            n_nosol++;
+            long long cap0 = g_cap_hit;
+            bool b = dfsBrute(0, R*C);
+            if(b){ printf("MISS bag %d\n", g_bt); n_bad++; exit(3); }
+            if(g_cap_hit > cap0) n_unconfirmed++; else n_nosol++;
         }
         return;
     }
@@ -159,6 +161,7 @@ int main(int argc, char** argv){
         printf("bag %2d: sol=%lld nosol=%lld bad=%lld\n", bt, n_sol-s0, n_nosol-z0, n_bad);
         fflush(stdout);
     }
-    printf("DONE sol=%lld nosol=%lld bad=%lld\n", n_sol, n_nosol, n_bad);
+    printf("DONE sol=%lld nosol=%lld bad=%lld cap_hit=%lld unconfirmed=%lld\n",
+           n_sol, n_nosol, n_bad, g_cap_hit, n_unconfirmed);
     return n_bad?1:0;
 }
