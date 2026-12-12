@@ -17,3 +17,9 @@
 /itemorder/ITEM_ORDER_TEST/runs/
 __pycache__/
 *.pyc
+
+# LaTeX 中间产物
+/paper/*.aux
+/paper/*.log
+/paper/*.out
+/paper/*.toc
