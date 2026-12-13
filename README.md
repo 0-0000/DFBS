@@ -120,15 +120,15 @@ jkkkk
 
 ## 引用
 
-> 徽章使用 Zenodo **概念 DOI**（`10.5281/zenodo.25128633`，始终指向最新版本）；下面的 BibTeX 引用具体版本 `v1.0.0`，使用版本 DOI `10.5281/zenodo.25128634`。
+> 徽章使用 Zenodo **概念 DOI**（`10.5281/zenodo.25128633`，始终指向最新版本）；下面的 BibTeX 引用具体版本 `v1.0.2`，使用版本 DOI `10.5281/zenodo.25142892`。
 
 `ibtex
 @software{dfbs2026,
   author  = {{0-0000}},
   title   = {DFBS: 三角洲行动背包的完备装箱求解器},
   year    = {2026},
-  version = {v1.0.0},
-  doi     = {10.5281/zenodo.25128634},
+  version = {v1.0.2},
+  doi     = {10.5281/zenodo.25142892},
   url     = {https://github.com/0-0000/DFBS}
 }
 `
